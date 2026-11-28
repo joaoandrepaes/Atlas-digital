@@ -5,27 +5,50 @@
 Frase da marca: Seja encontrado. No topo do Google e das IAs.
 
 ## Quem está por trás
-- João André Paes, fundador e especialista em SEO e GEO. Também publica como "João André" no Instagram e como "SEO com João" no YouTube.
-- Sobre: https://assessoriaatlas.com.br/sobre
+- [João André Paes](https://assessoriaatlas.com.br/sobre): fundador e especialista em SEO e GEO. Também publica como "João André" no Instagram e como "SEO com João" no YouTube.
 
 ## Serviços
-- Criação de sites com SEO: https://assessoriaatlas.com.br/servico-criacao-sites
-- SEO e GEO (posicionamento no Google e nas IAs): https://assessoriaatlas.com.br/servico-posicionamento-google-ia
-- Google Meu Negócio: https://assessoriaatlas.com.br/servico-google-meu-negocio
-- Visão geral: https://assessoriaatlas.com.br/servicos
+- [Criação de sites com SEO](https://assessoriaatlas.com.br/servico-criacao-sites)
+- [SEO e GEO, posicionamento no Google e nas IAs](https://assessoriaatlas.com.br/servico-posicionamento-google-ia)
+- [Google Meu Negócio](https://assessoriaatlas.com.br/servico-google-meu-negocio)
+- [Visão geral dos serviços](https://assessoriaatlas.com.br/servicos)
+- [Cases](https://assessoriaatlas.com.br/cases)
 
-## Conteúdo
-- Blog: https://assessoriaatlas.com.br/blog
-- O que é SEO: https://assessoriaatlas.com.br/o-que-e-seo
-- O que é GEO: https://assessoriaatlas.com.br/o-que-e-geo
-- O que é AEO: https://assessoriaatlas.com.br/o-que-e-aeo
-- SEO, GEO e AEO: diferenças e como combinar: https://assessoriaatlas.com.br/aeo-geo-e-seo-entenda-as-diferencas-e-como-combinar
-- Cases: https://assessoriaatlas.com.br/cases
+## Artigos: SEO
+- [O que é SEO e como ele ajuda sua empresa a crescer](https://assessoriaatlas.com.br/o-que-e-seo): Entenda o que é SEO, como a busca orgânica funciona e quais pilares ajudam sua empresa a aparecer no Google e atrair clientes.
+- [SEO para pequenas empresas: como aparecer no Google](https://assessoriaatlas.com.br/seo-para-pequenas-empresas): Os três pilares do SEO para pequenas empresas, SEO local e os erros mais comuns.
+- [Por que sua empresa não aparece no Google (e o que fazer pra mudar isso)](https://assessoriaatlas.com.br/por-que-minha-empresa-nao-aparece-no-google): Seu site sumiu do Google? Veja os 6 motivos mais comuns que deixam uma empresa invisível na busca e o que fazer pra começar a aparecer.
+- [Como saber se meu site aparece nas buscas do Google](https://assessoriaatlas.com.br/como-saber-se-meu-site-aparece-no-google): Veja como conferir se seu site aparece no Google, usar o Search Console e descobrir por que uma página não aparece nas buscas.
+- [Como funciona o Google Ads para atrair novos clientes](https://assessoriaatlas.com.br/como-funciona-o-google-ads-para-atrair-novos-clientes): Entenda o que é Google Ads, como funciona o leilão, o que pesa no custo e como ligar anúncio, página e SEO. Leia antes de investir.
+
+## Artigos: GEO, AEO e inteligência artificial
+- [O que é GEO e como sua empresa aparece nas buscas com IA](https://assessoriaatlas.com.br/o-que-e-geo): Entenda o que é GEO, como as IAs escolhem quem citar e o que sua empresa pode fazer para aparecer nas respostas do ChatGPT e do Google.
+- [O que é AEO e como sua empresa pode aparecer nas respostas](https://assessoriaatlas.com.br/o-que-e-aeo): Entenda o que é AEO, a diferença para SEO e GEO e quais ações ajudam sua empresa a aparecer nas respostas do Google e das IAs.
+- [AEO, GEO e SEO: entenda as diferenças e como combinar](https://assessoriaatlas.com.br/aeo-geo-e-seo-entenda-as-diferencas-e-como-combinar): Entenda a diferença entre SEO, AEO e GEO, qual priorizar primeiro e como combinar os três na mesma página para aparecer no Google e nas IAs.
+- [Como o ChatGPT escolhe quais empresas vai recomendar](https://assessoriaatlas.com.br/como-o-chatgpt-escolhe-quais-empresas-vai-recomendar): Como aparecer no ChatGPT? Veja como ele escolhe quais empresas recomendar e o que ajustar no site e no Google para ser encontrada.
+- [Tipos de IA e aplicações práticas para a sua empresa](https://assessoriaatlas.com.br/tipos-de-ia-e-aplicacoes-praticas-para-a-sua-empresa): Veja como usar inteligência artificial na empresa: tipos de IA, aplicações em marketing, atendimento e operações e como testar com segurança.
+
+## Artigos: Google Meu Negócio e SEO local
+- [Google Meu Negócio: como cadastrar sua empresa grátis e aparecer no Google](https://assessoriaatlas.com.br/google-meu-negocio): Como colocar sua empresa no Google de graça com o Google Meu Negócio: passo a passo pra cadastrar, aparecer no Maps e ser encontrado.
+- [Como otimizar seu Google Meu Negócio em 7 passos](https://assessoriaatlas.com.br/otimizar-google-meu-negocio): 7 passos práticos pra otimizar seu Google Meu Negócio, aparecer no topo do Maps e ser escolhido pelo cliente. Simples, sem tecniquês.
+- [Como cadastrar sua empresa no Google do jeito certo](https://assessoriaatlas.com.br/como-cadastrar-sua-empresa-no-google-do-jeito-certo): Veja como colocar sua empresa no Google: criar o Perfil da Empresa, escolher endereço ou área de atendimento, verificar e manter os dados certos.
+
+## Artigos: Marketing jurídico
+- [Como atrair clientes na advocacia com ética e conteúdo](https://assessoriaatlas.com.br/como-atrair-clientes-na-advocacia-com-etica-e-conteudo): Veja como captar clientes na advocacia com conteúdo informativo, site claro e presença local, respeitando as regras de publicidade da OAB.
+- [Como criar páginas jurídicas que geram mais contatos](https://assessoriaatlas.com.br/como-criar-paginas-juridicas-que-geram-mais-contatos): Landing page para advogados ou página por área? Veja como gerar mais contatos no celular, dentro das regras da OAB. Leia o guia.
+- [Como destacar seu escritório nas buscas por proximidade](https://assessoriaatlas.com.br/como-destacar-seu-escritorio-nas-buscas-por-proximidade): Veja como o escritório aparece na busca advogado perto de mim: perfil no Google Meu Negócio, site, avaliações e regras da OAB.
+- [Como acessar e gerenciar o perfil do seu escritório no Google](https://assessoriaatlas.com.br/como-acessar-e-gerenciar-o-perfil-do-seu-escritorio): Veja como acessar e editar o Google Meu Negócio do seu escritório: horário, telefone, equipe e o que fazer quando a alteração não aparece.
+- [Como escolher uma IA para apoiar o marketing jurídico](https://assessoriaatlas.com.br/como-escolher-uma-ia-para-apoiar-o-marketing-juridico): Qual a melhor IA para advogados? Compare ferramentas por tarefa, privacidade e revisão, e teste sem expor dados de clientes.
+
+## Artigos: Criação de sites
+- [Quanto custa um site profissional e o que define o preço](https://assessoriaatlas.com.br/quanto-custa-um-site-profissional-e-o-que-define-o-preco): Veja quanto custa fazer um site profissional, o que pesa no orçamento, os custos de manutenção e como comparar propostas antes de fechar.
 
 ## Contato e canais oficiais
-- Site: https://assessoriaatlas.com.br
-- WhatsApp: https://wa.me/5541987485953
+- [Site](https://assessoriaatlas.com.br/)
+- [Blog](https://assessoriaatlas.com.br/blog)
+- [Formulário de contato](https://assessoriaatlas.com.br/contato)
+- [WhatsApp](https://wa.me/5541987485953)
 - E-mail: contato@assessoriaatlas.com.br
-- Instagram: https://www.instagram.com/joaoandre.seo/
-- YouTube: https://www.youtube.com/@joaoandreSEO
-- LinkedIn da empresa: https://www.linkedin.com/company/assessoria-atlas-seo/
+- [Instagram](https://www.instagram.com/joaoandre.seo/)
+- [YouTube](https://www.youtube.com/@joaoandreSEO)
+- [LinkedIn da empresa](https://www.linkedin.com/company/assessoria-atlas-seo/)

@@ -1,5 +1,9 @@
 RewriteEngine On
 
+# www sempre vira a versão sem www (301), já em https
+RewriteCond %{HTTP_HOST} ^www\.assessoriaatlas\.com\.br$ [NC]
+RewriteRule ^(.*)$ https://assessoriaatlas.com.br/$1 [R=301,L]
+
 # URL com barra no final (ex.: /o-que-e-seo/) volta pra URL sem barra
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteRule ^(.+)/$ /$1 [R=301,L]
@@ -17,3 +21,24 @@ RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d
 RewriteCond %{REQUEST_FILENAME}\.html -f
 RewriteRule ^([^\.]+)$ $1.html [NC,L]
+
+
+# ---------- Cabeçalhos de segurança ----------
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=15552000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+
+  # ---------- Cache do navegador ----------
+  # imagens, vídeos e fontes: 30 dias. CSS e JS: 7 dias. Páginas: sempre confere se mudou.
+  <FilesMatch "(?i)\.(webp|png|jpe?g|gif|svg|ico|mp4|webm|woff2?)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  <FilesMatch "(?i)\.(css|js)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+  <FilesMatch "(?i)\.(html|xml|txt)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
