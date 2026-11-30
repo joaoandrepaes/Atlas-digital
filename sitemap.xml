@@ -52,7 +52,7 @@
 
   <url>
     <loc>https://assessoriaatlas.com.br/blog</loc>
-    <lastmod>2026-08-26</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -181,6 +181,12 @@
   <url>
     <loc>https://assessoriaatlas.com.br/como-criar-paginas-juridicas-que-geram-mais-contatos</loc>
     <lastmod>2026-11-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://assessoriaatlas.com.br/o-que-sao-as-visoes-gerais-de-ia-na-busca-do-google</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

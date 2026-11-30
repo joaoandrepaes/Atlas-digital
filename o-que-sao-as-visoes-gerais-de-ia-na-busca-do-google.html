@@ -1,0 +1,1134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+ <!-- Google tag (gtag.js) -->
+ <script async src="https://www.googletagmanager.com/gtag/js?id=G-PJFJD5NFWH"></script>
+ <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag("js", new Date());
+  gtag("config", "G-PJFJD5NFWH");
+ </script>
+
+ <meta charset="utf-8">
+ <meta name="robots" content="index, follow">
+ <meta name="author" content="Assessoria Atlas">
+ <meta name="publisher" content="Assessoria Atlas">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <title>O que são as visões gerais de IA na busca do Google</title>
+ <meta name="description" content="Qual a IA do Google? Entenda a diferença entre Gemini e visões gerais de IA e veja como sua empresa pode aparecer nas respostas da Busca.">
+ <meta name="keywords" content="qual a ia do google, visão geral de ia, ai overviews, gemini, ia na busca do google, seo, geo">
+
+ <link rel="canonical" href="https://assessoriaatlas.com.br/o-que-sao-as-visoes-gerais-de-ia-na-busca-do-google">
+ <meta property="og:type" content="article">
+ <meta property="og:url" content="https://assessoriaatlas.com.br/o-que-sao-as-visoes-gerais-de-ia-na-busca-do-google">
+ <meta property="og:title" content="O que são as visões gerais de IA na busca do Google">
+ <meta property="og:description" content="Qual a IA do Google? Entenda a diferença entre Gemini e visões gerais de IA e veja como sua empresa pode aparecer nas respostas da Busca.">
+  <meta property="og:image" content="https://assessoriaatlas.com.br/images/visao-geral-de-ia-google-capa.webp">
+ <meta property="og:image:alt" content="Busca do Google com uma visão geral de IA sobre manutenção de ar-condicionado ao lado das páginas usadas como fonte">
+ <link rel="icon" href="images/favicon.png?v=2">
+ <link rel="apple-touch-icon" href="images/favicon.png?v=2">
+ <link rel="icon" type="image/png" sizes="256x256" href="images/favicon.png?v=2">
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:wght@500;600;700&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:wght@500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Lora:wght@500;600;700&display=swap" rel="stylesheet"></noscript>
+ <style>
+/* =================================================================
+ ASSESSORIA ATLAS design system
+ ================================================================= */
+:root {
+ --atlas-black: #000000;
+ --atlas-white: #FFFFFF;
+ --atlas-green: #00C170;
+ --atlas-green-dark: #0E7A22;
+ --atlas-ink: #171717;
+ --atlas-gray-900: #171717;
+ --atlas-gray-700: #404040;
+ --atlas-gray-500: #737373;
+ --atlas-gray-300: #d4d4d4;
+ --atlas-gray-200: #e5e5e5;
+ --atlas-gray-100: #f5f5f5;
+ --atlas-on-black-1: #FFFFFF;
+ --atlas-on-black-2: #d4d4d4;
+ --atlas-on-black-3: #a3a3a3;
+ --atlas-on-black-line:#262626;
+
+ --fg-default: var(--atlas-ink);
+ --fg-strong: var(--atlas-black);
+ --fg-muted: var(--atlas-gray-500);
+ --fg-on-black: var(--atlas-on-black-1);
+ --fg-on-black-muted: var(--atlas-on-black-2);
+
+ --accent: var(--atlas-green);
+ --accent-dark: var(--atlas-green-dark);
+
+ --focus-ring: 0 0 0 3px rgba(0,193,112, 0.45);
+
+ --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+ --font-serif: "Lora", Georgia, serif;
+
+ --fw-semi: 600;
+ --fw-bold: 700;
+ --fw-black: 800;
+ --fw-ultra: 900;
+
+ --fs-h2: clamp(30px, 3.2vw, 44px);
+ --fs-h3: clamp(22px, 2vw, 28px);
+ --fs-body-lg: 20px;
+ --fs-body: 17px;
+ --fs-eyebrow: 13px;
+
+ --lh-tight: 1.05;
+ --lh-snug: 1.2;
+ --lh-relaxed: 1.6;
+
+ --tracking-tight: -0.02em;
+ --tracking-wide: 0.14em;
+
+ --section-y: clamp(64px, 9vw, 128px);
+ --container: 1200px;
+ --container-pad: clamp(20px, 4vw, 48px);
+
+ --radius-md: 10px;
+ --radius-lg: 14px;
+ --radius-xl: 20px;
+ --radius-full: 999px;
+
+ --ease-standard: cubic-bezier(0.2, 0.6, 0.2, 1);
+ --dur-2: 200ms;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { overflow-x: hidden; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; scroll-behavior: smooth; }
+body {
+ overflow-x: hidden;
+ font-family: var(--font-sans);
+ font-size: var(--fs-body);
+ line-height: var(--lh-relaxed);
+ color: var(--fg-default);
+ background: #000;
+ margin: 0;
+ padding-top: 140px;
+}
+h1, h2, h3, h4 { margin: 0; text-wrap: balance; }
+h1, h2, h3 { font-family: var(--font-serif); }
+p { margin: 0; text-wrap: pretty; }
+ul, ol { margin: 0; padding: 0; }
+img { display: block; max-width: 100%; }
+a { color: var(--accent-dark); text-decoration: none; transition: color var(--dur-2) var(--ease-standard); }
+
+h2 {
+ font-size: var(--fs-h2); font-weight: var(--fw-bold);
+ line-height: var(--lh-snug); letter-spacing: var(--tracking-tight); color: #fff;
+}
+h3 {
+ font-size: var(--fs-h3); font-weight: var(--fw-semi);
+ line-height: var(--lh-snug); color: #fff;
+}
+
+.lead { font-size: var(--fs-body-lg); line-height: 1.5; color: #d4d4d4; }
+.eyebrow {
+ font-size: var(--fs-eyebrow); font-weight: var(--fw-semi);
+ letter-spacing: var(--tracking-wide); color: var(--accent); text-transform: uppercase;
+}
+.on-black { color: #ffffff; }
+.on-black-muted { color: #d4d4d4; }
+
+.container {
+ max-width: var(--container);
+ margin: 0 auto;
+ padding-inline: var(--container-pad);
+}
+.section-head { margin-bottom: clamp(40px, 5vw, 64px); max-width: 56ch; }
+.section-head--center { margin-inline: auto; text-align: center; }
+.section-head h2 { margin: 0 0 12px; }
+.section-head .lead { color: #a3a3a3; }
+.section-head--dark .lead { color: #d4d4d4; }
+.section-head--dark h2 { color: #fff; }
+
+/* ---------- BOTÕES ---------- */
+.btn {
+ display: inline-flex; align-items: center; gap: 8px;
+ padding: 14px 22px; border-radius: var(--radius-md);
+ font-family: inherit; font-size: 15px; font-weight: 600;
+ border: 0; cursor: pointer; text-decoration: none;
+ transition: background var(--dur-2) var(--ease-standard),
+ color var(--dur-2) var(--ease-standard),
+ transform 80ms var(--ease-standard);
+ white-space: nowrap;
+}
+.btn:active { transform: scale(0.98); }
+.btn--sm { padding: 10px 16px; font-size: 14px; }
+.btn--primary { background: var(--atlas-green); color: #000; }
+.btn--primary:hover { background: var(--atlas-green-dark); color: #fff; }
+.btn--outline-light { background: transparent; color: #fff; border: 1.5px solid #fff; }
+.btn--outline-light:hover { background: #fff; color: #000; }
+.btn--on-green { background: #fff; color: var(--atlas-green-dark); }
+.btn--on-green:hover { background: #000; color: var(--atlas-green); }
+
+.link-ghost {
+ display: inline-flex; align-items: center;
+ color: var(--atlas-green); font-weight: 600; font-size: 15px;
+ text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 2px;
+ transition: color var(--dur-2) var(--ease-standard), border-color var(--dur-2) var(--ease-standard);
+}
+.link-ghost:hover { color: #fff; border-bottom-color: #000; }
+.link-ghost--light { color: var(--atlas-green); }
+.link-ghost--light:hover { color: #fff; border-bottom-color: #fff; }
+
+/* ---------- HEADER ---------- */
+.site-header {
+ position: fixed; top: 0; left: 0; right: 0;
+ height: 140px; background: #fff; z-index: 50;
+ border-bottom: 1px solid #e5e5e5;
+}
+.site-header__inner {
+ max-width: var(--container); margin: 0 auto; height: 100%;
+ padding-inline: var(--container-pad);
+ display: flex; align-items: center; justify-content: space-between; gap: 20px;
+}
+.site-header__brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.site-header__mark { height: 120px; width: auto; }
+.site-header__wordmark { color: #000; font-weight: 700; letter-spacing: 0.06em; font-size: 14px; }
+.site-header__nav { display: flex; gap: 28px; }
+.site-header__link {
+ color: #000; text-decoration: none; font-size: 14px; font-weight: 500;
+ transition: color var(--dur-2) var(--ease-standard);
+ position: relative; padding: 4px 0;
+}
+.site-header__link:hover,
+.site-header__link.is-active { color: #007A3D; }
+.site-header__link.is-active::after {
+ content: ""; position: absolute; left: 0; right: 0; bottom: -2px;
+ height: 2px; background: var(--atlas-green);
+}
+/* dropdown de serviços */
+.site-header__item { position: relative; display: flex; align-items: center; align-self: stretch; }
+.site-header__dropdown {
+ display: none; position: absolute; top: 100%; margin-top: -1px; z-index: 100; left: 50%; transform: translateX(-50%);
+ background: #fff; border: 1px solid #e5e5e5; border-radius: var(--radius-lg);
+ padding: 8px; min-width: 250px; box-shadow: 0 20px 50px rgba(0,0,0,.6);
+}
+.site-header__item:hover .site-header__dropdown { display: block; }
+.site-header__dropdown a {
+ display: block; padding: 11px 14px; border-radius: var(--radius-md);
+ font-size: 14px; color: #404040; font-weight: 500;
+}
+.site-header__dropdown a:hover { background: #f5f5f5; color: var(--atlas-green); }
+.site-header__caret { margin-left: 4px; }
+
+.site-header__menu-btn {
+ display: none; background: none; border: none; cursor: pointer;
+ color: #000; padding: 8px; touch-action: manipulation;
+ align-items: center; justify-content: center;
+ -webkit-tap-highlight-color: transparent;
+ position: relative; z-index: 60;
+}
+@media (max-width: 820px) {
+ .site-header__nav { display: none; }
+ .site-header__nav.is-open {
+ display: flex; flex-direction: column; gap: 0;
+ position: absolute; top: 72px; left: 0; right: 0;
+ background: #fff; padding: 16px var(--container-pad) 24px;
+ border-bottom: 1px solid #e5e5e5;
+ }
+ .site-header__nav.is-open .site-header__link { padding: 12px 0; font-size: 16px; }
+ .site-header__inner { align-items: center; }
+ .site-header__menu-btn { display: flex; align-items: center; justify-content: center; }
+ .site-header .btn { display: none !important; }
+}
+
+/* ---------- HERO ---------- */
+.hero { background: #000; padding: clamp(64px, 10vw, 128px) 0; position: relative; overflow: hidden; }
+.hero__inner {
+ display: grid; grid-template-columns: 1.05fr 0.95fr;
+ gap: clamp(40px, 6vw, 80px); align-items: center;
+}
+.hero__copy .eyebrow { margin-bottom: 24px; }
+.hero__headline {
+ font-size: clamp(40px, 6vw, 78px); font-weight: 800;
+ line-height: 1.02; letter-spacing: -0.025em; color: #fff;
+ margin: 0 0 28px; text-wrap: balance;
+}
+.hero__sub { font-size: 18px; line-height: 1.55; color: #d4d4d4; max-width: 48ch; margin: 0 0 36px; }
+.hero__ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+@media (max-width: 900px) { .hero__inner { grid-template-columns: 1fr; } }
+
+/* ---------- GSEARCH ---------- */
+.gsearch {
+ background: #fff; border-radius: 18px; padding: 22px;
+ box-shadow: 0 30px 80px rgba(0,0,0,0.5); position: relative;
+}
+.gsearch::before {
+ content: ""; position: absolute; top: -18px; left: -18px; right: 36px; bottom: 36px;
+ border: 2px solid var(--atlas-green); border-radius: 18px; z-index: -1; pointer-events: none;
+}
+.gsearch__bar {
+ display: flex; align-items: center; gap: 10px;
+ padding: 12px 16px; border: 1px solid #e5e5e5; border-radius: 999px;
+ margin-bottom: 14px; color: #737373;
+}
+.gsearch__query { color: #171717; font-size: 14px; }
+.gsearch__caret {
+ display: inline-block; width: 1px; background: #171717;
+ margin-left: 1px; animation: blink 1s steps(2) infinite; height: 14px; vertical-align: middle;
+}
+@keyframes blink { to { background: transparent; } }
+.gsearch__chips { display: flex; gap: 8px; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 1px solid #f0f0f0; }
+.gsearch__chip { font-size: 11px; padding: 4px 10px; border-radius: 999px; color: #404040; border: 1px solid #e5e5e5; }
+.gsearch__chip.is-on { background: #000; color: #fff; border-color: #000; }
+.gsearch__result { padding: 12px 0; border-bottom: 1px solid #f5f5f5; position: relative; }
+.gsearch__result:last-child { border: 0; }
+.gsearch__result.is-top { padding-left: 16px; border-left: 3px solid var(--atlas-green); margin-left: -16px; }
+.gsearch__badge {
+ display: inline-block; background: var(--atlas-green); color: #000;
+ font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+ padding: 3px 8px; border-radius: 4px; margin-bottom: 6px;
+}
+.gsearch__url { font-size: 11px; color: #737373; margin-bottom: 4px; }
+.gsearch__title { font-size: 16px; font-weight: 600; color: #0E7A22; margin-bottom: 4px; line-height: 1.3; }
+.gsearch__snippet { font-size: 12px; color: #404040; line-height: 1.45; }
+.gsearch__stars { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+.gsearch__stars > span:first-child { color: #f59e0b; font-size: 12px; }
+.gsearch__rating { font-size: 11px; color: #737373; }
+/* sitelinks (criação de sites) */
+.gsearch__sitelinks { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.gsearch__sitelink { font-size: 11px; color: #0E7A22; border: 1px solid #e5e5e5; border-radius: 6px; padding: 3px 9px; }
+/* AI overview (SEO/IAs) */
+.gsearch__ai {
+ background: #f5fbf7; border: 1px solid #d3eddd; border-radius: 12px;
+ padding: 14px 16px; margin-bottom: 14px;
+}
+.gsearch__ai-label {
+ display: flex; align-items: center; gap: 6px; font-size: 10px; font-weight: 700;
+ letter-spacing: 0.08em; text-transform: uppercase; color: #0E7A22; margin-bottom: 8px;
+}
+.gsearch__ai-text { font-size: 12px; color: #171717; line-height: 1.5; }
+.gsearch__ai-text strong { color: #0E7A22; }
+.gsearch__ai-sources { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+.gsearch__ai-source { font-size: 10px; color: #1a73e8; background: #e8f0fe; padding: 2px 8px; border-radius: 10px; }
+
+/* ---------- CREDIBILITY ---------- */
+.credibility { background: #000; padding: 56px 0; border-top: 1px solid #262626; border-bottom: 1px solid #262626; }
+.credibility__inner { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.credibility__num {
+ font-size: clamp(36px, 5vw, 56px); font-weight: 800;
+ color: var(--atlas-green-dark); letter-spacing: -0.025em;
+ line-height: 1; margin-bottom: 8px; font-variant-numeric: tabular-nums;
+}
+.credibility__label { font-size: 14px; color: #a3a3a3; max-width: 22ch; line-height: 1.4; }
+@media (max-width: 760px) { .credibility__inner { grid-template-columns: 1fr 1fr; row-gap: 32px; } }
+
+/* ---------- SERVICES ---------- */
+.services { padding: var(--section-y) 0; background: #000; }
+.services__grid {
+ display: grid; grid-template-columns: 1fr 1.18fr 1fr;
+ gap: 18px; align-items: stretch; margin-bottom: 28px;
+}
+@media (max-width: 980px) { .services__grid { grid-template-columns: 1fr; } }
+
+.svc-card {
+ position: relative; background: var(--atlas-green-dark); color: #fff;
+ border-radius: 12px; padding: 28px 28px 26px;
+ display: flex; flex-direction: column;
+ overflow: hidden; isolation: isolate;
+ transition: transform var(--dur-2) var(--ease-standard); min-height: 380px;
+ text-decoration: none;
+}
+.svc-card:hover { transform: translateY(-3px); }
+.svc-card--feature { padding: 34px 32px 30px; min-height: 430px; }
+
+.svc-card__num {
+ position: absolute;
+ font-size: clamp(56px, 5.2vw, 76px); font-weight: 800;
+ color: var(--atlas-green); line-height: 1; letter-spacing: -0.04em;
+ font-variant-numeric: tabular-nums; z-index: 2; pointer-events: none;
+}
+.svc-card--num-tl .svc-card__num { top: 20px; left: 24px; }
+.svc-card--num-tr .svc-card__num { top: 20px; right: 28px; }
+.svc-card--num-bl .svc-card__num { top: 20px; left: 24px; font-size: clamp(48px, 4.2vw, 62px); }
+
+.svc-card--num-tl .svc-card__title,
+.svc-card--num-tr .svc-card__title { margin-top: 78px; }
+.svc-card--feature.svc-card--num-tr .svc-card__title { margin-top: 88px; }
+.svc-card--num-bl .svc-card__title { margin-top: 78px; }
+
+.svc-card__title {
+ font-size: clamp(26px, 2.2vw, 32px); font-weight: 600; color: #fff;
+ letter-spacing: -0.015em; line-height: 1.1; margin: 0 0 14px; position: relative; z-index: 2;
+}
+.svc-card__desc { font-size: 15px; color: rgba(186,245,207,0.95); line-height: 1.55; margin: 0 0 22px; max-width: 32ch; position: relative; z-index: 2; }
+.svc-card__bullets {
+ list-style: none; padding: 0; margin: 0 0 26px;
+ display: flex; flex-direction: column; gap: 10px; flex: 1; position: relative; z-index: 2;
+}
+.svc-card__bullets li {
+ display: grid; grid-template-columns: 16px 1fr; gap: 10px;
+ align-items: flex-start; color: #fff; font-size: 14px; line-height: 1.45;
+}
+.svc-card__arrow { color: var(--atlas-green); font-weight: 700; line-height: 1.45; font-size: 15px; }
+.svc-card__more {
+ color: var(--atlas-green); font-weight: 600; font-size: 14px;
+ text-decoration: none; align-self: flex-start; padding-bottom: 2px;
+ border-bottom: 1px solid transparent;
+ transition: border-color var(--dur-2) var(--ease-standard);
+ margin-top: auto; position: relative; z-index: 2;
+}
+.svc-card__more:hover { border-bottom-color: var(--atlas-green); }
+
+.svc-card__lines {
+ position: absolute; inset: 0; pointer-events: none; z-index: 0;
+ background-image:
+ linear-gradient(to right, rgba(0,193,112,0.14) 1px, transparent 1px),
+ linear-gradient(to bottom, rgba(0,193,112,0.14) 1px, transparent 1px);
+ background-size: 28px 28px;
+ mask-image: linear-gradient(135deg, black 0%, black 55%, transparent 95%);
+ -webkit-mask-image: linear-gradient(135deg, black 0%, black 55%, transparent 95%);
+}
+.svc-card__shape {
+ position: absolute; width: 280px; height: 280px;
+ right: -110px; bottom: -110px; border-radius: 50%;
+ background: var(--atlas-green); opacity: 0.12; z-index: 0; pointer-events: none;
+}
+
+.bundle-card {
+ background: #000; color: #fff; border: 2px solid var(--atlas-green);
+ border-radius: var(--radius-xl); padding: 30px clamp(28px,4vw,44px);
+ display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 28px; margin-top: 8px;
+}
+@media (max-width: 760px) { .bundle-card { grid-template-columns: 1fr; } }
+.bundle-card__badge {
+ display: inline-block; background: var(--atlas-green); color: #000;
+ font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+ padding: 5px 11px; border-radius: 999px; margin-bottom: 14px;
+}
+.bundle-card__title {
+ font-size: clamp(28px,3vw,36px); font-weight: 800;
+ letter-spacing: -0.02em; margin: 0 0 10px; color: #fff;
+}
+.bundle-card__desc { font-size: 16px; color: #d4d4d4; margin: 0; max-width: 56ch; line-height: 1.55; }
+.services__alt { text-align: center; margin-top: 28px; }
+
+/* ---------- HOW ---------- */
+.how { padding: var(--section-y) 0; background: #000; }
+.how__grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 32px; list-style: none; padding: 0; margin: 0; }
+@media (max-width: 900px) { .how__grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .how__grid { grid-template-columns: 1fr; } }
+.how__step { display: flex; flex-direction: column; gap: 10px; position: relative; padding-top: 8px; }
+.how__step::before {
+ content: ""; position: absolute; top: 0; left: 0; width: 32px; height: 2px; background: var(--atlas-green);
+}
+.how__num {
+ font-size: clamp(64px,7vw,96px); font-weight: 900; color: var(--atlas-green);
+ line-height: 0.95; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; margin: 12px 0 8px;
+}
+.how__title { color: #fff; font-size: 20px; font-weight: 700; }
+.how__desc { color: #d4d4d4; font-size: 14px; line-height: 1.55; max-width: 28ch; }
+
+/* ---------- CASES ---------- */
+.cases { padding: var(--section-y) 0; background: #000; }
+.cases__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+@media (max-width: 760px) { .cases__grid { grid-template-columns: 1fr; } }
+
+.case-card {
+ background: #111; border: 1px solid #262626;
+ border-radius: var(--radius-lg); padding: 28px;
+ display: flex; flex-direction: column; gap: 14px;
+ transition: border-color var(--dur-2) var(--ease-standard), transform var(--dur-2) var(--ease-standard);
+}
+.case-card:hover { border-color: var(--atlas-green); transform: translateY(-2px); }
+.case-card__meta { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.case-card__name { font-weight: 700; color: #fff; font-size: 16px; }
+.case-card__seg { font-size: 12px; color: #737373; }
+.case-card__problem { font-size: 14px; color: #d4d4d4; line-height: 1.5; margin: 0; }
+.case-card__result { display: flex; flex-direction: column; gap: 2px; padding: 8px 0; }
+.case-card__num {
+ font-size: clamp(56px,6vw,72px); font-weight: 800; color: var(--atlas-green-dark);
+ letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums;
+}
+.case-card__num-label { font-size: 13px; color: #a3a3a3; }
+.case-card__quote {
+ font-size: 15px; color: #d4d4d4; line-height: 1.5; margin: 0;
+ padding-top: 16px; border-top: 1px solid #262626; font-style: italic;
+}
+
+/* ---------- ABOUT (mantido no CSS, mas seção removida das páginas) ---------- */
+.about { padding: var(--section-y) 0; background: #000; position: relative; overflow: hidden; }
+.about__inner { display: grid; grid-template-columns: 1.4fr 0.6fr; align-items: center; gap: 40px; }
+@media (max-width: 900px) { .about__inner { grid-template-columns: 1fr; } }
+.about__copy h2 { margin: 18px 0 22px; max-width: 18ch; color: #fff; }
+.about__copy .lead { margin-bottom: 28px; max-width: 50ch; }
+.about__visual { display: grid; place-items: center; }
+.about__number {
+ font-size: clamp(180px,22vw,320px); font-weight: 900;
+ color: transparent; -webkit-text-stroke: 2px #262626;
+ line-height: 0.85; letter-spacing: -0.05em; user-select: none;
+}
+
+/* ---------- FAQ ---------- */
+.faq { padding: var(--section-y) 0; background: #000; }
+.faq__list {
+ display: flex; flex-direction: column; gap: 1px;
+ background: #262626; border: 1px solid #262626;
+ border-radius: var(--radius-lg); overflow: hidden; max-width: 880px; margin: 0 auto;
+}
+.faq__item { background: #111; }
+.faq__q {
+ width: 100%; background: transparent; border: 0;
+ padding: 22px 26px; display: flex; justify-content: space-between; align-items: center; gap: 20px;
+ font-family: inherit; font-size: 17px; font-weight: 600; color: #fff;
+ cursor: pointer; text-align: left;
+ touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+ transition: background var(--dur-2) var(--ease-standard);
+}
+.faq__q:hover { background: #1a1a1a; }
+.faq__icon {
+ width: 32px; height: 32px; flex-shrink: 0; border-radius: 999px;
+ background: #262626; display: grid; place-items: center; color: var(--atlas-green);
+ transition: background var(--dur-2) var(--ease-standard), color var(--dur-2) var(--ease-standard);
+}
+.faq__item.is-open .faq__icon { background: var(--atlas-green); color: #000; }
+.faq__a { padding: 0 26px 24px; font-size: 15px; color: #d4d4d4; line-height: 1.65; max-width: 68ch; display: none; }
+.faq__item.is-open .faq__a { display: block; }
+
+/* ---------- CTA FINAL ---------- */
+.cta-final { background: var(--atlas-green-dark); padding: var(--section-y) 0; }
+.cta-final__inner { text-align: center; max-width: 720px; margin: 0 auto; }
+.cta-final__title {
+ font-size: clamp(32px,4.4vw,56px); font-weight: 800;
+ letter-spacing: -0.02em; color: #fff; margin: 0 0 16px;
+ line-height: 1.1; text-wrap: balance;
+}
+.cta-final__sub { font-size: 18px; color: rgba(255,255,255,0.85); margin: 0 0 32px; }
+
+/* ---------- FOOTER ---------- */
+.site-footer { background: #fff; border-top: 1px solid #e5e5e5; padding-top: 64px; }
+.site-footer__inner { display: grid; grid-template-columns: 1.2fr 1fr 1fr 1fr; gap: 32px; padding-bottom: 56px; }
+@media (max-width: 760px) { .site-footer__inner { grid-template-columns: 1fr 1fr; gap: 24px; } }
+@media (max-width: 480px) { .site-footer__inner { grid-template-columns: 1fr; } }
+@media (max-width: 480px) { .site-footer__bar-inner { flex-direction: column; text-align: center; gap: 8px; } }
+.site-footer__brand { display: flex; gap: 14px; align-items: center; }
+.site-footer__mark { height: 130px; width: auto; max-width: 400px; object-fit: contain; }
+.site-footer__name { color: #000; font-weight: 700; letter-spacing: 0.06em; font-size: 14px; margin-bottom: 6px; }
+.site-footer__tag { color: #737373; font-size: 13px; line-height: 1.45; max-width: 24ch; }
+.site-footer__col-title { color: #000; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 14px; }
+.site-footer__col ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.site-footer__col a { color: #404040; font-size: 14px; text-decoration: none; transition: color var(--dur-2) var(--ease-standard); }
+.site-footer__col li { color: #404040; font-size: 14px; }
+.site-footer__col a:hover { color: var(--atlas-green); }
+.site-footer__bar { border-top: 1px solid #e5e5e5; padding: 22px 0; }
+.site-footer__bar-inner {
+ display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+ color: #737373; font-size: 12px;
+}
+
+/* =================================================================
+ PÁGINAS INTERNAS page-hero, layout com sumário, conteúdo
+ ================================================================= */
+.page-hero { background: #000; padding: clamp(56px, 9vw, 112px) 0 clamp(48px, 7vw, 88px); position: relative; overflow: hidden; }
+.page-hero__inner {
+ display: grid; grid-template-columns: 1.05fr 0.95fr;
+ gap: clamp(40px, 6vw, 80px); align-items: center;
+}
+@media (max-width: 900px) { .page-hero__inner { grid-template-columns: 1fr; } }
+.page-hero__headline {
+ font-size: clamp(34px, 4.6vw, 60px); font-weight: 800;
+ line-height: 1.05; letter-spacing: -0.025em; color: #fff; margin: 0 0 22px;
+}
+.page-hero__headline span { color: var(--atlas-green); }
+.page-hero__sub { font-size: 18px; line-height: 1.55; color: #d4d4d4; max-width: 50ch; margin: 0 0 32px; }
+
+/* layout sumário + conteúdo */
+.svc-layout {
+ display: grid; grid-template-columns: 240px 1fr; gap: 56px;
+ max-width: var(--container); margin: 0 auto; padding: var(--section-y) var(--container-pad);
+ align-items: start;
+}
+@media (max-width: 900px) { .svc-layout { grid-template-columns: 1fr; gap: 36px; } }
+
+.sumario { position: sticky; top: 96px; }
+@media (max-width: 900px) { .sumario { position: static; } }
+.sumario__label {
+ font-size: var(--fs-eyebrow); font-weight: 600; letter-spacing: var(--tracking-wide);
+ text-transform: uppercase; color: var(--atlas-green); margin-bottom: 16px;
+}
+.sumario__list { display: flex; flex-direction: column; gap: 2px; }
+@media (max-width: 900px) { .sumario__list { flex-direction: row; flex-wrap: wrap; gap: 6px; } }
+.sumario__link {
+ display: block; padding: 8px 14px; font-size: 14px; font-weight: 500; color: #a3a3a3;
+ border-left: 2px solid #262626; border-radius: 0 var(--radius-md) var(--radius-md) 0;
+ transition: color var(--dur-2), border-color var(--dur-2), background var(--dur-2);
+}
+.sumario__link:hover, .sumario__link.is-active {
+ color: #fff; border-left-color: var(--atlas-green); background: #0d1f12;
+}
+@media (max-width: 900px) {
+ .sumario__link { border-left: none; border-bottom: 2px solid #e5e5e5; border-radius: var(--radius-md) var(--radius-md) 0 0; }
+ .sumario__link:hover, .sumario__link.is-active { border-bottom-color: var(--atlas-green); }
+}
+.sumario__cta { margin-top: 26px; }
+@media (max-width: 900px) { .sumario__cta { margin-top: 16px; } }
+
+/* conteúdo do artigo */
+.svc-content h2 {
+ font-size: var(--fs-h3); margin: 48px 0 16px; scroll-margin-top: 96px;
+}
+.svc-content h2:first-child { margin-top: 0; }
+.svc-content h3 {
+ font-size: 20px; font-weight: 600; margin: 28px 0 12px; color: #000; scroll-margin-top: 96px;
+}
+.svc-content p { font-size: var(--fs-body); color: #d4d4d4; line-height: 1.7; margin-bottom: 16px; }
+.svc-content strong { color: #fff; }
+.svc-content ul { list-style: none; margin: 0 0 22px; display: flex; flex-direction: column; gap: 9px; }
+.svc-content ul li { padding-left: 26px; position: relative; font-size: var(--fs-body); color: #d4d4d4; line-height: 1.6; }
+.svc-content ul li::before {
+ content: "→"; position: absolute; left: 0; top: 0; color: var(--atlas-green-dark); font-weight: 700;
+}
+.svc-callout {
+ background: #0d1f12; border: 1px solid #1a3d22; border-left: 3px solid var(--atlas-green);
+ border-radius: var(--radius-md); padding: 20px 24px; margin: 28px 0;
+}
+.svc-callout p { color: #d4d4d4; margin: 0; font-size: 15px; }
+
+/* formulário de contato */
+.contato { padding: var(--section-y) 0; background: #000; }
+.contato__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(36px,5vw,72px); align-items: start; }
+@media (max-width: 820px) { .contato__grid { grid-template-columns: 1fr; } }
+.contato__info-item { margin-bottom: 22px; }
+.contato__info-label { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--atlas-green-dark); margin-bottom: 4px; }
+.contato__info-value { font-size: 16px; color: #171717; }
+.contato__form { display: flex; flex-direction: column; gap: 16px; }
+.contato__field { display: flex; flex-direction: column; gap: 6px; }
+.contato__field label { font-size: 14px; font-weight: 600; color: #fff; }
+.contato__field input, .contato__field textarea {
+ font-family: inherit; font-size: 15px; padding: 12px 14px; border: 1px solid #d4d4d4;
+ border-radius: var(--radius-md); color: #fff; background: #1a1a1a; border-color: #404040; transition: border-color var(--dur-2);
+}
+.contato__field input:focus, .contato__field textarea:focus { outline: none; border-color: var(--atlas-green); box-shadow: var(--focus-ring); }
+.contato__field textarea { resize: vertical; min-height: 120px; }
+
+
+/* -------- BOTÃO FLUTUANTE WHATSAPP -------- */
+.wpp-float {
+ position: fixed; bottom: calc(28px + env(safe-area-inset-bottom, 0px)); right: 28px; z-index: 9999;
+ width: 60px; height: 60px; border-radius: 50%;
+ background: #00C170; color: #fff;
+ display: flex; align-items: center; justify-content: center;
+ box-shadow: 0 4px 24px rgba(0,193,112,0.55);
+ animation: flutuar 4s ease-in-out infinite;
+ transition: transform 150ms, box-shadow 150ms;
+ text-decoration: none;
+}
+.wpp-float:hover { transform: scale(1.1); box-shadow: 0 6px 32px rgba(0,193,112,0.7); }
+.wpp-float svg { pointer-events: none; }
+
+
+/* -------- BLOG LAYOUT -------- */
+.blog-wrap { background: #000; }
+.blog-layout {
+ display: grid; grid-template-columns: 260px 1fr;
+ gap: 48px; max-width: var(--container);
+ margin: 0 auto; padding: 56px var(--container-pad) 96px;
+ align-items: start;
+}
+@media (max-width: 900px) { .blog-layout { grid-template-columns: 1fr; gap: 32px; } }
+
+.blog-sidebar { position: sticky; top: 88px; }
+@media (max-width: 900px) { .blog-sidebar { position: static; } }
+
+.blog-search {
+ display: flex; align-items: center; gap: 10px;
+ background: #111; border: 1px solid #262626; border-radius: 8px;
+ padding: 10px 14px; margin-bottom: 32px;
+}
+.blog-search input {
+ flex: 1; background: transparent; border: 0; outline: none;
+ font-family: inherit; font-size: 14px; color: #fff;
+}
+.blog-search input::placeholder { color: #737373; }
+.blog-search svg { color: #737373; flex-shrink: 0; cursor: pointer; }
+
+.blog-cat-title { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #fff; margin-bottom: 14px; }
+.blog-cats { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 2px; }
+.blog-cats a {
+ display: block; padding: 8px 12px; font-size: 14px; color: #a3a3a3;
+ border-radius: 6px; transition: background 150ms, color 150ms; text-decoration: none;
+}
+.blog-cats a:hover, .blog-cats a.is-active { background: #111; color: #00C170; }
+
+.blog-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; }
+@media (max-width: 1100px) { .blog-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .blog-grid { grid-template-columns: 1fr; } }
+
+.blog-card { background: #111; border: 1px solid #262626; border-radius: 12px; overflow: hidden; transition: border-color 150ms, transform 150ms; display: flex; flex-direction: column; }
+.blog-card:hover { border-color: #404040; transform: translateY(-3px); }
+
+.blog-card__img { height: 176px; position: relative; overflow: hidden; display: flex; align-items: flex-end; padding: 12px; }
+.blog-card__img--seo { background: linear-gradient(135deg, #0d1f12 0%, #1a3d22 55%, #0E7A22 100%); }
+.blog-card__img--gmn { background: linear-gradient(135deg, #0d1a2e 0%, #0f2d5c 55%, #1d4ed8 100%); }
+.blog-card__img--sites { background: linear-gradient(135deg, #1a0f00 0%, #3d2200 55%, #92400e 100%); }
+.blog-card__img--mkt { background: linear-gradient(135deg, #1a000d 0%, #3d0020 55%, #86198f 100%); }
+
+.blog-card__cat {
+ background: #00C170; color: #000; font-size: 10px; font-weight: 700;
+ letter-spacing: 0.1em; text-transform: uppercase; padding: 4px 10px; border-radius: 4px; z-index: 1;
+}
+.blog-card__soon {
+ position: absolute; top: 10px; right: 10px;
+ background: rgba(0,0,0,0.65); color: #737373; font-size: 10px; font-weight: 600;
+ padding: 3px 8px; border-radius: 4px; letter-spacing: 0.05em;
+}
+.blog-card__body { padding: 16px 16px 18px; flex: 1; display: flex; flex-direction: column; }
+.blog-card__date { font-size: 11px; color: #737373; letter-spacing: 0.04em; margin-bottom: 8px; text-transform: uppercase; }
+.blog-card__title { font-size: 12.5px; font-weight: 700; color: #fff; line-height: 1.35; letter-spacing: 0.01em; margin: 0 0 10px; text-transform: uppercase; flex: 1; }
+.blog-card__excerpt { font-size: 13px; color: #a3a3a3; line-height: 1.55; margin: 0 0 14px; }
+.blog-card__link { font-size: 12px; font-weight: 700; color: #00C170; letter-spacing: 0.05em; text-decoration: none; margin-top: auto; }
+.blog-card__link:hover { color: #fff; }
+
+</style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Início",
+   "item": "https://assessoriaatlas.com.br/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Blog",
+   "item": "https://assessoriaatlas.com.br/blog"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "O que são as visões gerais de IA na busca do Google",
+   "item": "https://assessoriaatlas.com.br/o-que-sao-as-visoes-gerais-de-ia-na-busca-do-google"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BlogPosting",
+ "headline": "O que são as visões gerais de IA na busca do Google",
+ "description": "Qual a IA do Google? Entenda a diferença entre Gemini e visões gerais de IA e veja como sua empresa pode aparecer nas respostas da Busca.",
+ "image": "https://assessoriaatlas.com.br/images/visao-geral-de-ia-google-capa.webp",
+ "author": {
+  "@type": "Person",
+  "name": "João André Paes",
+  "url": "https://assessoriaatlas.com.br/sobre",
+  "@id": "https://assessoriaatlas.com.br/#joao-andre"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Assessoria Atlas",
+  "logo": {
+   "@type": "ImageObject",
+   "url": "https://assessoriaatlas.com.br/og-default.png"
+  },
+  "@id": "https://assessoriaatlas.com.br/#empresa",
+  "url": "https://assessoriaatlas.com.br"
+ },
+ "datePublished": "2026-11-30",
+ "dateModified": "2026-11-30",
+ "inLanguage": "pt-BR",
+ "keywords": "qual a ia do google, visão geral de ia, gemini",
+ "wordCount": 2624,
+ "mainEntityOfPage": "https://assessoriaatlas.com.br/o-que-sao-as-visoes-gerais-de-ia-na-busca-do-google"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Qual é a IA do Google?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "O nome é Gemini, usado nos modelos de inteligência artificial e no assistente do Google. A empresa também aplica IA em vários produtos. Na Busca, o resumo que pode aparecer junto dos resultados é chamado de visão geral de IA, um recurso diferente do aplicativo de conversa."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Visão geral de IA e Gemini são a mesma coisa?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Não. O Gemini também é o assistente com quem você conversa para tirar dúvidas, escrever ou planejar tarefas. A visão geral de IA é um recurso da Busca: aparece nos resultados de algumas pesquisas, resume o assunto e mostra links para que você confira as informações."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Por que a visão geral de IA não aparece na minha busca?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "O Google exibe o resumo quando seus sistemas entendem que ele acrescenta algo aos resultados tradicionais. Por isso, muitas pesquisas continuam sem esse bloco. A apresentação também pode mudar conforme a consulta. Você não precisa baixar um aplicativo separado: basta pesquisar normalmente na Busca do Google."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Como fazer minha empresa aparecer na visão geral de IA?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Comece garantindo que as páginas estejam indexadas e possam aparecer no Google com um trecho. Depois, publique respostas claras e específicas, mantenha os dados da empresa atualizados e cuide do SEO técnico. Essas ações melhoram as chances, mas a escolha das páginas citadas é feita pelo Google."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Dá para medir os cliques da visão geral de IA no Search Console?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Os acessos vindos dos recursos de IA entram nos dados gerais do relatório de desempenho do Search Console, no tipo de pesquisa Web, segundo a documentação do Google consultada em 30/11/2026. Acompanhe também ligações, formulários e pedidos de orçamento para saber se a visibilidade gera oportunidades."
+   }
+  }
+ ]
+}
+</script>
+<style>
+/* ===== BLOG POST — TEMA CLARO (fundo branco) ===== */
+body{overflow-x:clip;}
+.post-hero{background:#fff;padding:44px 0 6px;}
+.post-hero .container{max-width:1000px;}
+.post-hero__eyebrow{color:#0E7A22;font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px;}
+.post-hero__title{font-family:var(--font-serif);color:#111;font-size:clamp(30px,4vw,46px);line-height:1.14;font-weight:700;letter-spacing:-.02em;margin:0 0 14px;}
+.post-hero__title span{color:#00C170;}
+.post-hero__sub{color:#444;font-size:19px;line-height:1.5;max-width:60ch;margin:0 0 10px;}
+.post-hero__meta{color:#8a8a8a;font-size:14px;}
+.post-wrap{background:#fff;}
+.post-layout{max-width:1060px;margin:0 auto;padding:28px var(--container-pad) 80px;display:grid;grid-template-columns:210px 1fr;gap:44px;align-items:start;}
+@media(max-width:680px){.post-layout{grid-template-columns:1fr;gap:22px;}}
+/* SUMÁRIO fixo à esquerda (sticky) */
+.post-toc{position:sticky;top:160px;align-self:start;max-height:calc(100vh - 190px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#cfd8d3 transparent;padding-right:6px;}
+@media(max-width:680px){.post-toc{position:static;top:auto;max-height:none;overflow:visible;border-bottom:1px solid #e5e5e5;padding-bottom:14px;}}
+.post-toc__label{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#111;margin-bottom:14px;}
+.post-toc__list{display:flex;flex-direction:column;gap:2px;}
+@media(max-width:680px){.post-toc__list{flex-direction:row;flex-wrap:wrap;gap:6px;}}
+.post-toc__link{display:block;padding:7px 12px;font-size:14px;color:#555;border-left:2px solid #e5e5e5;text-decoration:none;transition:color .2s,background .2s,border-color .2s;}
+.post-toc__link:hover{color:#0E7A22;background:#f5f5f5;}
+.post-toc__link.is-active{color:#0E7A22;font-weight:600;border-left-color:#00C170;background:#eafff3;}
+@media(max-width:680px){.post-toc__link{border-left:none;border:1px solid #e5e5e5;border-radius:999px;}.post-toc__link.is-active{border-color:#00C170;}}
+.post-toc__cta{margin-top:20px;}
+/* CONTEÚDO */
+.post-content{color:#333;font-size:18px;line-height:1.75;min-width:0;}
+.post-content h2{font-family:var(--font-serif);color:#111;font-size:28px;line-height:1.25;margin:40px 0 14px;scroll-margin-top:170px;}
+.post-content h3{font-family:var(--font-serif);color:#111;font-size:21px;margin:28px 0 10px;scroll-margin-top:170px;}
+.post-content p{margin:0 0 16px;}
+.post-content strong{color:#111;}
+.post-content a{color:#1a56db;text-decoration:underline;font-weight:600;}
+.post-content a:hover{color:#0f3ea8;}
+.post-content ul{list-style:none;margin:0 0 20px;padding:0;display:flex;flex-direction:column;gap:9px;}
+.post-content ul li{padding-left:26px;position:relative;line-height:1.6;}
+.post-content ul li::before{content:"\2192";position:absolute;left:0;top:0;color:#00C170;font-weight:700;}
+.post-content .art-img{display:block;width:100%;max-width:520px;height:auto;margin:28px auto;border-radius:12px;border:1px solid #e5e5e5;}
+.post-content table{width:100%;border-collapse:collapse;margin:24px 0;font-size:16px;}
+.post-content th,.post-content td{border:1px solid #e5e5e5;padding:12px 14px;text-align:left;vertical-align:top;color:#333;}
+.post-content th{background:#eafff3;color:#0E7A22;font-weight:700;}
+.post-callout{background:#eefdf4;border-left:4px solid #00C170;border-radius:8px;padding:18px 22px;margin:26px 0;}
+.pref-source{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 20px;background:#eafff3;border:1px solid #bfe8cf;border-radius:14px;padding:18px 22px;margin:34px 0 6px;}
+.pref-source__txt{font-size:15px;color:#333;flex:1;min-width:260px;}
+.pref-source__txt strong{display:block;color:#0A0A0A;font-size:16px;margin-bottom:2px;}
+.pref-source__btn{background:#00C170;color:#0A0A0A;font-weight:800;font-size:14px;padding:11px 18px;border-radius:999px;text-decoration:none;white-space:nowrap;}
+.pref-source__btn:hover{background:#0E7A22;color:#fff;}
+.post-callout p{margin:0;color:#333;}
+</style>
+<style>.leia-tambem{border-top:2px solid #00C170;margin:32px 0 8px;padding-top:6px}.leia-tambem ul{padding-left:20px}.leia-tambem li{margin:6px 0}.post-content code{background:#f2f6f4;padding:1px 6px;border-radius:4px;font-size:.92em}</style>
+<style>.post-video{margin:28px auto;max-width:360px;text-align:center}.post-video__label{font-size:15px;color:#555;margin:0 0 10px}.post-video__frame{position:relative;width:100%;aspect-ratio:9/16;border-radius:14px;overflow:hidden;background:#0A0A0A}.post-video__frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}</style>
+<style id="a11y-contraste">body .post-hero__meta{color:#666}body .post-hero__title span{color:#00894f}body .post-content a.pref-source__btn{color:#0a0a0a}body .post-content a.pref-source__btn:hover{color:#fff}body .cta-final .cta-final__sub{color:#fff}body .post-content .post-video figcaption{color:#666!important}</style>
+</head>
+<body>
+
+ <header class="site-header" id="top">
+ <div class="site-header__inner">
+ <a href="/" class="site-header__brand" title="Assessoria Atlas - Agência de SEO em Curitiba">
+ <img width="480" height="320" src="images/NOVA-LOGO-PRETA.webp" alt="Assessoria Atlas" class="site-header__mark" title="Assessoria Atlas - Agência de SEO em Curitiba">
+ </a>
+ <nav class="site-header__nav" id="main-nav">
+ <a href="/" class="site-header__link" title="Voltar para a página inicial da Assessoria Atlas">Início</a>
+ <a href="servicos" class="site-header__link" title="Serviços de SEO em Curitiba - Assessoria Atlas">Serviços</a>
+ <a href="sobre" class="site-header__link" title="Sobre a Assessoria Atlas">Sobre</a><a href="cases" class="site-header__link" title="Cases de sucesso Assessoria Atlas">Cases</a>
+ <a href="blog" class="site-header__link is-active" title="Blog de SEO e Marketing Digital - Assessoria Atlas">Blog</a>
+ <a href="contato" class="site-header__link" title="Entre em contato com a Assessoria Atlas">Contato</a>
+ </nav>
+ <button class="site-header__menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false">
+ <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+ </button>
+ <a href="https://wa.me/5541987485953" class="btn btn--primary btn--header" style="display:inline-flex;align-items:center;gap:6px;" target="_blank" rel="noopener" title="WhatsApp agência de marketing digital em Curitiba"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Falar agora</a>
+ </div>
+ </header>
+<main>
+
+ <section class="post-hero">
+ <div class="container">
+ <div class="post-hero__eyebrow">Blog · GEO e IAs</div>
+ <h1 class="post-hero__title">O que são as <span>visões gerais de IA</span> na busca do Google</h1>
+ <p class="post-hero__sub">Qual é a IA do Google, o que muda entre o Gemini e o resumo que aparece na busca e o que sua empresa pode fazer.</p>
+ <p class="post-hero__meta">Por João André Paes · 30 de novembro de 2026 · Leitura de ~11 min</p>
+ </div>
+ </section>
+
+ <div class="post-wrap">
+ <div class="post-layout">
+ <aside class="post-toc">
+ <div class="post-toc__label">Pule pro que interessa</div>
+ <nav class="post-toc__list">
+ <a class="post-toc__link" href="#o-que-mais-importa">O que mais importa</a>
+ <a class="post-toc__link" href="#qual-e-a-ia">Qual é a IA do Google?</a>
+ <a class="post-toc__link" href="#gemini-ou-visao-geral">Gemini x visão geral de IA</a>
+ <a class="post-toc__link" href="#onde-encontrar">Onde a IA aparece na busca</a>
+ <a class="post-toc__link" href="#como-funciona">Como o resumo é montado</a>
+ <a class="post-toc__link" href="#nao-encerra">O resumo não encerra a pesquisa</a>
+ <a class="post-toc__link" href="#como-pesquisar">Como pesquisar melhor</a>
+ <a class="post-toc__link" href="#links-das-fontes">Os links das fontes</a>
+ <a class="post-toc__link" href="#seo-empresas">O que muda no SEO</a>
+ <a class="post-toc__link" href="#pagina-util">Como ser útil como referência</a>
+ <a class="post-toc__link" href="#limites">Limites e cuidados</a>
+ <a class="post-toc__link" href="#conclusao">Conclusão</a>
+ <a class="post-toc__link" href="#perguntas-frequentes">Perguntas frequentes</a>
+ </nav>
+ <div class="post-toc__cta"><a class="btn btn--primary btn--sm" href="https://wa.me/5541987485953?text=Ol%C3%A1%2C%20vim%20do%20blog%20e%20quero%20um%20diagn%C3%B3stico%20do%20meu%20site." target="_blank" rel="noopener" title="Diagnóstico gratuito - Assessoria Atlas">Quero um diagnóstico</a></div>
+ </aside>
+
+ <article class="post-content">
+<img class="art-img" src="images/visao-geral-de-ia-google-capa.webp" alt="Busca do Google com uma visão geral de IA sobre manutenção de ar-condicionado ao lado das páginas usadas como fonte" title="Busca do Google com uma visão geral de IA sobre manutenção de ar-condicionado ao lado das páginas usadas como fonte" width="1280" height="720" fetchpriority="high" decoding="async">
+<p>Se você quer saber qual a IA do Google, a resposta é <strong>Gemini</strong>. Já o resumo que pode aparecer dentro da pesquisa se chama <strong>visão geral de IA</strong> (em inglês, AI Overview). Os dois são do Google, mas ocupam lugares diferentes.</p>
+<p><strong>Visão geral de IA é um resumo gerado por inteligência artificial que aparece na página de resultados do Google quando o sistema entende que ele ajuda naquela pesquisa. O texto reúne informações sobre a pergunta e mostra links para páginas da web, para quem quiser conferir ou se aprofundar.</strong></p>
+<h2 id="o-que-mais-importa">O que mais importa</h2>
+<ul>
+<li><strong>Gemini</strong> é o nome dos modelos e do assistente de IA do Google.</li>
+<li><strong>Visão geral de IA</strong> é um recurso da Busca e não aparece em todas as pesquisas.</li>
+<li>Os links e os resultados tradicionais continuam na página.</li>
+<li>Para aparecer como link, a página precisa estar indexada e poder ser exibida com um trecho no Google.</li>
+<li>SEO e <a href="o-que-e-geo">GEO, a otimização para respostas de IA</a>, trabalham juntos. Ninguém consegue prometer a citação.</li>
+</ul>
+<h2 id="qual-e-a-ia">Qual é a IA do Google: Gemini ou visão geral na Busca?</h2>
+<p>O nome mais conhecido da inteligência artificial do Google é Gemini, mas a resposta exibida no topo de uma pesquisa tem outro nome: visão geral de IA. O primeiro é uma família de modelos e uma experiência de assistente; a segunda é um recurso integrado à página de resultados da Busca.</p>
+<p>Na prática, a pergunta “qual é a IA do Google?” pode se referir a diferentes coisas. Alguém pode estar procurando um assistente para conversar, uma ferramenta para ajudar a escrever ou a síntese automática que aparece depois de pesquisar uma dúvida. Saber qual dessas tarefas está em jogo evita comparar produtos e recursos que cumprem funções diferentes.</p>
+<p>O Google também oferece experiências de IA em produtos e serviços distintos. Por isso, dizer apenas “a IA do Google” não identifica necessariamente um aplicativo específico. Quando a pessoa pergunta algo na Busca e recebe um resumo com referências, ela está vendo uma função da pesquisa, não simplesmente uma conversa aberta com um assistente.</p>
+<h2 id="gemini-ou-visao-geral">Gemini e visões gerais de IA resolvem tarefas diferentes</h2>
+<p>Gemini é mais adequado para uma interação direta com um assistente de IA. A pessoa pode fazer perguntas em sequência, pedir reformulações ou solicitar ajuda para desenvolver uma tarefa. Já a visão geral aparece dentro da busca para resumir informações sobre uma consulta e apresentar caminhos para continuar pesquisando. Se a sua dúvida é qual ferramenta usar no trabalho, veja os <a href="tipos-de-ia-e-aplicacoes-praticas-para-a-sua-empresa">tipos de IA e as aplicações práticas para empresas</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Recurso</th>
+<th>Onde aparece</th>
+<th>Uso mais comum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gemini</td>
+<td>Em experiências próprias do assistente e integrações do Google</td>
+<td>Conversar, explorar ideias e pedir ajuda em tarefas</td>
+</tr>
+<tr>
+<td>Visão geral de IA</td>
+<td>Na página de resultados da Busca, quando exibida</td>
+<td>Obter uma síntese inicial e encontrar páginas relacionadas</td>
+</tr>
+</tbody>
+</table>
+<p>A escolha depende da tarefa. Para uma resposta resumida durante uma pesquisa, a visão geral é a experiência relevante. Para uma conversa mais aberta, faz sentido usar o assistente Gemini.</p>
+<img class="art-img" src="images/gemini-x-visao-geral-de-ia-diferenca.webp" alt="Comparação entre o assistente Gemini, usado em conversa, e a visão geral de IA exibida nos resultados da Busca do Google" title="Comparação entre o assistente Gemini, usado em conversa, e a visão geral de IA exibida nos resultados da Busca do Google" width="1280" height="720" loading="lazy" decoding="async">
+<h2 id="onde-encontrar">Onde encontrar a inteligência artificial na pesquisa do Google?</h2>
+<p>As visões gerais de IA aparecem na própria página de resultados da Busca, quando o Google considera que uma síntese pode ajudar naquela pesquisa. Elas não são necessariamente mostradas para todas as consultas, e a posição e a apresentação do recurso podem variar conforme a pesquisa e a experiência disponível para a pessoa.</p>
+<p>Para procurar uma resposta, basta fazer uma busca normalmente. Se uma visão geral for exibida, ela costuma aparecer junto dos demais elementos da página, com uma resposta resumida e referências para algumas páginas. Se não aparecer, isso não significa que a pessoa esteja usando o serviço errado ou que precise abrir um aplicativo separado para habilitá-la.</p>
+<p>Esse formato também não é o mesmo que o <strong>Modo IA</strong>, a experiência de conversa dentro da Busca, que <a href="https://blog.google/intl/pt-br/produtos/busca-do-google-agora-o-brasil-ja-pode-usar-o-modo-ia-em-portugues" target="_blank" rel="noopener">começou a chegar em português do Brasil em setembro de 2025</a>. A visão geral é o resumo exibido junto dos resultados. O Modo IA é voltado a perguntas mais longas e a continuar a conversa. Em junho de 2026, o Google informou que as <a href="https://blog.google/intl/pt-br/novidades/novas-oportunidades-controle-e-insights-para-proprietarios-de-sites/" target="_blank" rel="noopener">visões gerais já passavam de 2,5 bilhões de usuários por mês</a>.</p>
+<h2 id="como-funciona">Como o Google monta uma visão geral de IA?</h2>
+<p>Uma visão geral é uma síntese produzida por inteligência artificial a partir da consulta e de informações que o sistema considera relevantes. Ela pode reunir vários aspectos de uma pergunta e mostrar links para páginas que ajudem a pessoa a conferir ou ampliar a resposta. O resultado não é uma reprodução integral de um único site.</p>
+<p>Segundo o Google, a visão geral e o Modo IA podem usar a chamada <strong>ramificação de consultas</strong>: o sistema faz várias pesquisas relacionadas, em subtemas e fontes diferentes, para montar a resposta.</p>
+<img class="art-img" src="images/como-google-monta-visao-geral-de-ia.webp" alt="Quatro etapas da visão geral de IA do Google: pergunta, buscas relacionadas, síntese e links para conferir" title="Quatro etapas da visão geral de IA do Google: pergunta, buscas relacionadas, síntese e links para conferir" width="1280" height="720" loading="lazy" decoding="async">
+<p>O formato pode ser útil quando a pesquisa envolve mais de uma etapa. Por exemplo, alguém que procura como escolher um serviço de manutenção de ar-condicionado pode querer entender fatores como tipo de equipamento, sinais de problema e critérios para contratar. A síntese pode organizar parte dessas informações, enquanto as páginas referenciadas oferecem contexto e detalhes adicionais.</p>
+<p>O sistema também pode não exibir esse recurso quando não considera que ele agregue valor à consulta. A aparência da página pode incluir resultados orgânicos, anúncios, mapas ou outros módulos, de acordo com o tipo de busca. Portanto, a visão geral é uma camada possível da experiência, não uma substituição automática de todos os demais resultados.</p>
+<p>Na <a href="https://developers.google.com/search/docs/appearance/ai-features?hl=pt-BR" target="_blank" rel="noopener">documentação oficial sobre recursos de IA na Busca</a>, consultada em 30/11/2026, o Google explica que a página precisa estar indexada e qualificada para aparecer na Pesquisa com um trecho. Não há exigência técnica extra, arquivo especial para IA nem marcação exclusiva. Para conferir o primeiro requisito, veja <a href="como-saber-se-meu-site-aparece-no-google">como saber se o seu site aparece no Google</a>.</p>
+<h2 id="nao-encerra">O resumo pode ajudar, mas não encerra a pesquisa</h2>
+<p>Uma visão geral serve como ponto de partida, não como prova de que todas as informações estão completas. Uma síntese curta pode deixar de fora condições, exceções ou diferenças importantes entre fontes. Quando a decisão envolve dinheiro, saúde, segurança ou uma contratação, é prudente abrir as referências e conferir o contexto antes de agir.</p>
+<p>Também vale observar o tipo de pergunta. Para uma dúvida simples, o resumo pode bastar para formar uma primeira compreensão. Para comparar opções, preços, regras ou especificações, as páginas originais costumam trazer detalhes que não cabem em poucas linhas e que podem mudar com o tempo.</p>
+<ul>
+<li>Leia a resposta inteira e identifique quais pontos ela realmente cobre.</li>
+<li>Abra os links relacionados à parte que mais importa para sua decisão.</li>
+<li>Confira datas, condições, localização e autoria nas páginas de origem.</li>
+<li>Se as fontes discordarem, não trate a síntese como decisão final.</li>
+</ul>
+<p>Esse hábito é especialmente importante porque uma resposta bem escrita ainda pode conter imprecisões ou simplificações. A IA organiza informação, mas a responsabilidade de avaliar o que se aplica ao caso concreto continua com a pessoa que pesquisa.</p>
+<h2 id="como-pesquisar">Como usar o recurso para pesquisar com mais eficiência</h2>
+<p>Para aproveitar uma resposta de IA na Busca, comece com uma pergunta clara e específica. Depois, use o resumo para identificar os conceitos principais e os links para aprofundar os pontos que dependem de contexto, região ou critérios pessoais.</p>
+<p>Uma consulta como “o que avaliar antes de contratar uma empresa de limpeza de estofados em Curitiba” dá mais contexto do que uma busca ampla por “limpeza de sofá”. Ela informa o serviço e a localização, o que pode ajudar a pessoa a encontrar informações mais relevantes. Isso não garante um resumo, nem substitui uma avaliação cuidadosa dos prestadores encontrados.</p>
+<p>Quando a primeira resposta não resolver a dúvida, ajuste a consulta em vez de repetir a mesma frase. Acrescente a condição que falta, como o tipo de imóvel, o equipamento ou a etapa do processo. Em buscas com várias partes, perguntas separadas também podem facilitar a conferência das fontes e evitar misturar assuntos diferentes.</p>
+<p>Uma forma prática de usar o recurso é tratar a síntese como um mapa inicial: ela pode mostrar quais tópicos investigar, enquanto as páginas originais ajudam a confirmar os detalhes. Esse método funciona melhor do que copiar a resposta sem verificar o que cada referência diz.</p>
+<div class="post-callout"><p><strong>Quer saber como a sua empresa aparece hoje no Google e nas IAs?</strong> Conheça o serviço de <a href="servico-posicionamento-google-ia">posicionamento no Google e nas IAs em Curitiba</a>.</p></div>
+<h2 id="links-das-fontes">Os links das fontes são importantes para leitores e sites</h2>
+<p>Os links exibidos junto de uma visão geral permitem que o leitor visite páginas relacionadas à resposta. Para quem pesquisa, eles são uma oportunidade de conferir uma afirmação, entender uma explicação mais completa ou encontrar um serviço que corresponda à necessidade. Para quem publica, são uma possível passagem entre a síntese e o conteúdo original.</p>
+<p>Ser incluído como referência pode trazer visibilidade. A seleção depende da consulta, da utilidade da página e de como o Google escolhe e apresenta as informações. Desconfie de quem diz que uma palavra-chave ou uma marcação específica faz a página ser citada.</p>
+<p>Além disso, um link em uma resposta não representa necessariamente uma recomendação editorial do Google. O leitor deve avaliar se a fonte é pertinente, atualizada e transparente sobre o que oferece. Empresas também devem medir o resultado com cuidado, observando visitas, contatos e conversões, não apenas a aparição pontual em uma tela.</p>
+<h2 id="seo-empresas">O que a mudança pode significar para o SEO de empresas</h2>
+<p>Para empresas, a inteligência artificial na Busca aumenta a importância de responder com clareza às dúvidas que antecedem uma compra. Um escritório de contabilidade, por exemplo, pode explicar quais documentos ajudam na abertura de uma empresa e quais etapas dependem do tipo de negócio. Uma clínica veterinária pode descrever os serviços oferecidos e as informações que o tutor deve levar ao agendamento.</p>
+<p>Conteúdo genérico, produzido apenas para repetir termos de pesquisa, tende a oferecer pouco apoio a quem precisa decidir. Em vez disso, cada página deve tratar de uma necessidade concreta, delimitar o que a empresa atende e explicar os próximos passos. Informações como área de atendimento, condições do serviço, perguntas frequentes no próprio conteúdo e formas de contato podem ser relevantes para o usuário.</p>
+<p>As visões gerais não substituem uma estratégia orgânica completa. A base continua sendo o <a href="o-que-e-seo">SEO</a>: páginas acessíveis, navegação clara, informações consistentes e conteúdo ligado ao que o público pesquisa. Se o site atual dificulta isso, a <a href="servico-criacao-sites">criação de um site profissional</a> pode ser o primeiro passo. Para um negócio local, o Maps tem um papel próprio, cuidado pela <a href="servico-google-meu-negocio">gestão do Google Meu Negócio</a>.</p>
+<p>Em Curitiba, pense em uma clínica veterinária do Água Verde. Ela precisa estar bem apresentada no mapa para quem procura atendimento perto e também ter páginas que respondam às dúvidas do tutor. Na Atlas, trabalhamos SEO e GEO com o mesmo peso. Se quiser separar os termos, compare <a href="aeo-geo-e-seo-entenda-as-diferencas-e-como-combinar">SEO, AEO e GEO</a>.</p>
+<h2 id="pagina-util">Como aumentar a chance de uma página ser útil como referência</h2>
+<p>Uma página fica mais clara para leitores e buscadores quando responde direto a uma pergunta e dá contexto suficiente. Isso melhora a utilidade para quem chega ao site e as chances de ela ser considerada.</p>
+<img class="art-img" src="images/pagina-util-fonte-visao-geral-de-ia.webp" alt="Exemplo de página sobre energia solar com resposta no começo e checklist para ser útil como fonte na visão geral de IA" title="Exemplo de página sobre energia solar com resposta no começo e checklist para ser útil como fonte na visão geral de IA" width="1280" height="720" loading="lazy" decoding="async">
+<ul>
+<li><strong>Responda cedo:</strong> apresente a conclusão principal no início da página, depois explique as condições e os detalhes.</li>
+<li><strong>Use evidências:</strong> informe critérios, etapas, exemplos e limites em vez de fazer afirmações vagas.</li>
+<li><strong>Identifique quem publica:</strong> explique o que a empresa faz e em quais situações suas informações se aplicam.</li>
+<li><strong>Mantenha os dados atualizados:</strong> revise preços, horários, áreas atendidas e regras quando mudarem.</li>
+<li><strong>Cuide do acesso técnico:</strong> permita que o Google rastreie e compreenda as páginas importantes do site.</li>
+</ul>
+<p>Por exemplo, uma empresa de instalação de energia solar pode criar uma página que explique quais fatores alteram o orçamento, quais etapas envolvem a instalação e que informações precisam ser avaliadas no imóvel. Uma descrição concreta ajuda o visitante a entender o serviço e evita apresentar uma promessa genérica que não se aplica a todos os casos.</p>
+<p>A lógica vale para outras IAs, com diferenças em cada uma. Veja <a href="como-o-chatgpt-escolhe-quais-empresas-vai-recomendar">como o ChatGPT escolhe quais empresas vai recomendar</a> e o que é <a href="o-que-e-aeo">AEO, o trabalho para aparecer nas respostas</a>.</p>
+<h2 id="limites">Quais são os limites e cuidados ao interpretar uma resposta?</h2>
+<p>Uma resposta gerada por IA pode simplificar demais um tema, misturar conceitos ou apresentar uma informação incorreta. O risco aumenta quando a pergunta é ambígua, envolve fatos recentes ou depende de uma condição específica que não foi mencionada na consulta.</p>
+<p>Também não devemos supor que a ordem ou a seleção de referências represente uma avaliação completa de todas as páginas disponíveis. A síntese é uma interface para explorar informação, não uma auditoria de fontes. Para comparar empresas, por exemplo, ainda é necessário analisar escopo, localização, experiência demonstrada e condições comerciais.</p>
+<p>Em temas que mudam, como regras, tarifas ou disponibilidade de serviços, procure a fonte oficial ou a página responsável pela informação. Em assuntos importantes para uma decisão pessoal, confirme os dados em mais de uma fonte adequada e, quando necessário, procure orientação profissional.</p>
+<p>Para negócios, o cuidado equivalente é não tomar uma aparição isolada como indicador suficiente de desempenho. Uma empresa pode acompanhar tráfego orgânico, ligações, formulários e pedidos de rota para entender se sua presença digital está gerando oportunidades reais. A interpretação depende de uma visão mais ampla do que apenas a resposta exibida na busca.</p>
+<h2 id="conclusao">Afinal, qual a IA do Google que você precisa conhecer?</h2>
+<p>Para conversar e pedir ajuda em tarefas, é o Gemini. Para entender o resumo que surge nos resultados da pesquisa, o nome é visão geral de IA. Para a sua empresa, o caminho é publicar conteúdo claro, específico e acessível ao Google.</p>
+<p>Na Assessoria Atlas, eu começo entendendo como o seu público pesquisa, quais páginas já respondem às dúvidas dele e onde estão as oportunidades. <a href="contato">Peça um diagnóstico</a> ou veja todos os <a href="servicos">serviços da Atlas</a>.</p>
+<h2 id="perguntas-frequentes">Perguntas frequentes</h2>
+<h3>Qual é a IA do Google?</h3>
+<p>O nome é Gemini, usado nos modelos de inteligência artificial e no assistente do Google. A empresa também aplica IA em vários produtos. Na Busca, o resumo que pode aparecer junto dos resultados é chamado de visão geral de IA, um recurso diferente do aplicativo de conversa.</p>
+<h3>Visão geral de IA e Gemini são a mesma coisa?</h3>
+<p>Não. O Gemini também é o assistente com quem você conversa para tirar dúvidas, escrever ou planejar tarefas. A visão geral de IA é um recurso da Busca: aparece nos resultados de algumas pesquisas, resume o assunto e mostra links para que você confira as informações.</p>
+<h3>Por que a visão geral de IA não aparece na minha busca?</h3>
+<p>O Google exibe o resumo quando seus sistemas entendem que ele acrescenta algo aos resultados tradicionais. Por isso, muitas pesquisas continuam sem esse bloco. A apresentação também pode mudar conforme a consulta. Você não precisa baixar um aplicativo separado: basta pesquisar normalmente na Busca do Google.</p>
+<h3>Como fazer minha empresa aparecer na visão geral de IA?</h3>
+<p>Comece garantindo que as páginas estejam indexadas e possam aparecer no Google com um trecho. Depois, publique respostas claras e específicas, mantenha os dados da empresa atualizados e cuide do SEO técnico. Essas ações melhoram as chances, mas a escolha das páginas citadas é feita pelo Google.</p>
+<h3>Dá para medir os cliques da visão geral de IA no Search Console?</h3>
+<p>Os acessos vindos dos recursos de IA entram nos dados gerais do relatório de desempenho do Search Console, no tipo de pesquisa Web, segundo a documentação do Google consultada em 30/11/2026. Acompanhe também ligações, formulários e pedidos de orçamento para saber se a visibilidade gera oportunidades.</p>
+<div class="leia-tambem"><h3>Leia também</h3><ul><li><a href="o-que-e-geo">O que é GEO e como sua empresa aparece nas buscas com IA</a></li><li><a href="como-o-chatgpt-escolhe-quais-empresas-vai-recomendar">Como o ChatGPT escolhe quais empresas vai recomendar</a></li><li><a href="aeo-geo-e-seo-entenda-as-diferencas-e-como-combinar">SEO, AEO e GEO: diferenças e como combinar</a></li></ul></div>
+<div class="post-callout"><p>Quer que a Atlas cuide disso pra você? <a href="contato">Fala comigo pra um diagnóstico gratuito.</a></p></div>
+ <div class="pref-source">
+ <div class="pref-source__txt"><strong>📌 Curte o conteúdo da Atlas?</strong>Adicione a gente como <b>Fonte Preferida no Google</b> e receba nossos artigos com prioridade nas suas buscas.</div>
+ <a class="pref-source__btn" href="https://google.com/preferences/source?q=assessoriaatlas.com.br" target="_blank" rel="noopener">⭐ Adicionar no Google</a>
+ </div>
+ </article>
+ </div>
+ </div>
+
+ <section class="cta-final">
+ <div class="container cta-final__inner">
+ <h2 class="cta-final__title">Prefere conversar agora?</h2>
+ <p class="cta-final__sub">Prefere que a gente olhe pro seu caso especificamente? Diagnóstico gratuito, sem compromisso.</p>
+ <div style="display:flex; gap:14px; flex-wrap:wrap; justify-content:center;">
+ <a href="https://wa.me/5541987485953?text=Ol%C3%A1%2C%20vim%20do%20blog%20e%20quero%20conversar%20sobre%20um%20diagn%C3%B3stico%20gratuito%20do%20meu%20neg%C3%B3cio." class="btn btn--on-green" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px" title="Falar no WhatsApp - Assessoria Atlas"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Quero meu diagnóstico</a>
+ <a href="contato" class="btn btn--outline-light" title="Solicitar diagnóstico gratuito pelo formulário - Assessoria Atlas">Prefiro pelo formulário</a>
+ </div>
+ </div>
+ </section>
+
+</main>
+ <footer class="site-footer">
+ <div class="container site-footer__inner">
+ <div class="site-footer__brand">
+ <a href="/" title="Assessoria Atlas"><img width="480" height="320" src="images/NOVA-LOGO-PRETA.webp" alt="Assessoria Atlas" class="site-footer__mark" title="Assessoria Atlas - Agência de SEO em Curitiba"></a>
+ </div>
+ <div class="site-footer__col">
+ <div class="site-footer__col-title">Navegar</div>
+ <ul><li><a href="/" title="Página inicial - Assessoria Atlas">Início</a></li><li><a href="/#serviços" title="Ver serviços de SEO em Curitiba - Assessoria Atlas">Serviços</a></li><li><a href="sobre" class="site-header__link" title="Sobre a Assessoria Atlas">Sobre</a><a href="cases" title="Cases de sucesso - Assessoria Atlas">Cases</a></li><li><a href="blog" title="Blog de SEO e Marketing Digital - Assessoria Atlas">Blog</a></li><li><a href="contato" title="Entre em contato - Assessoria Atlas">Contato</a></li></ul>
+ </div>
+ <div class="site-footer__col">
+ <div class="site-footer__col-title">Serviços</div>
+ <ul><li><a href="servico-google-meu-negocio" title="Otimização de Google Meu Negócio em Curitiba">Google Meu Negócio</a></li><li><a href="servico-criacao-sites" title="Criação de sites profissionais em Curitiba">Criação de Sites</a></li><li><a href="servico-posicionamento-google-ia" title="Posicionamento no Google e em IAs como ChatGPT">Google e IAs</a></li></ul>
+ </div>
+ <div class="site-footer__col">
+ <div class="site-footer__col-title">Contato</div>
+ <ul><li><a href="https://wa.me/5541987485953" title="WhatsApp agência de marketing digital em Curitiba">WhatsApp · (41) 98748-5953</a></li><li><a href="mailto:contato@assessoriaatlas.com.br" title="Enviar e-mail para a Assessoria Atlas">contato@assessoriaatlas.com.br</a></li><li>Curitiba · PR</li>
+ <li><a href="https://www.instagram.com/joaoandre.seo/" rel="me noopener" target="_blank" title="Instagram de João André Paes, Assessoria Atlas">Instagram · @joaoandre.seo</a></li>
+ <li><a href="https://www.youtube.com/@joaoandreSEO" rel="me noopener" target="_blank" title="Canal SEO com João no YouTube, Assessoria Atlas">YouTube · SEO com João</a></li>
+ <li><a href="https://www.linkedin.com/company/assessoria-atlas-seo/" rel="me noopener" target="_blank" title="Assessoria Atlas no LinkedIn">LinkedIn · Assessoria Atlas</a></li></ul>
+ </div>
+ </div>
+ <div class="site-footer__bar">
+ <div class="container site-footer__bar-inner">
+ <span>© 2026 Assessoria Atlas · por João André Paes. Posicionamento orgânico para negócios locais.</span>
+ <span>Curitiba · PR · Brasil</span>
+ </div>
+ </div>
+ </footer>
+
+ <script>
+// FAQ accordion
+document.querySelectorAll('.faq__q').forEach(function (btn) {
+ btn.addEventListener('click', function () {
+ var item = btn.closest('.faq__item');
+ var isOpen = item.classList.contains('is-open');
+ document.querySelectorAll('.faq__item').forEach(function (el) {
+ el.classList.remove('is-open');
+ el.querySelector('.faq__q').setAttribute('aria-expanded', 'false');
+ var minus = el.querySelector('.icon-minus');
+ var plus = el.querySelector('.icon-plus');
+ if (minus) minus.style.display = 'none';
+ if (plus) plus.style.display = '';
+ });
+ if (!isOpen) {
+ item.classList.add('is-open');
+ btn.setAttribute('aria-expanded', 'true');
+ var minus = item.querySelector('.icon-minus');
+ var plus = item.querySelector('.icon-plus');
+ if (minus) minus.style.display = '';
+ if (plus) plus.style.display = 'none';
+ }
+ });
+});
+
+// menu mobile
+var menuBtn = document.getElementById('menu-btn');
+var mainNav = document.getElementById('main-nav');
+if (menuBtn && mainNav) {
+ function toggleMenu(e) {
+ e.stopPropagation();
+ var open = mainNav.classList.toggle('is-open');
+ menuBtn.setAttribute('aria-expanded', String(open));
+ }
+ menuBtn.addEventListener('click', toggleMenu);
+}
+
+// scroll spy do sumário (páginas de serviço)
+var sumarioLinks = document.querySelectorAll('.sumario__link');
+if (sumarioLinks.length) {
+ var secoes = [].slice.call(sumarioLinks)
+ .map(function (l) { return document.querySelector(l.getAttribute('href')); })
+ .filter(Boolean);
+ var atualizar = function () {
+ var atual = secoes[0];
+ secoes.forEach(function (s) { if (window.scrollY >= s.offsetTop - 120) atual = s; });
+ sumarioLinks.forEach(function (l) {
+ l.classList.toggle('is-active', atual && l.getAttribute('href') === '#' + atual.id);
+ });
+ };
+ window.addEventListener('scroll', atualizar, { passive: true });
+ atualizar();
+}
+</script>
+
+<a href="https://wa.me/5541987485953?text=Oi%2C%20vim%20do%20Blog%20e%20gostaria%20de%20uma%20ajuda%21" class="wpp-float" title="WhatsApp agência de marketing digital em Curitiba" target="_blank" rel="noopener">
+ <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+ <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+ </svg>
+</a>
+
+<script>
+(function(){
+ var links=[].slice.call(document.querySelectorAll('.post-toc__link'));
+ if(!links.length)return;
+ var secs=links.map(function(l){return document.querySelector(l.getAttribute('href'));}).filter(Boolean);
+ function upd(){var cur=secs[0];secs.forEach(function(sx){if(window.scrollY>=sx.getBoundingClientRect().top+window.scrollY-180)cur=sx;});
+ links.forEach(function(l){l.classList.toggle('is-active',cur&&l.getAttribute('href')==='#'+cur.id);});
+ var toc=document.querySelector('.post-toc'),a=document.querySelector('.post-toc__link.is-active');
+ if(toc&&a&&toc.scrollHeight>toc.clientHeight){var top=toc.scrollTop,t=a.getBoundingClientRect().top-toc.getBoundingClientRect().top+top;if(t<top+40||t>top+toc.clientHeight-80)toc.scrollTop=t-toc.clientHeight/3;}}
+ window.addEventListener('scroll',upd,{passive:true});upd();
+})();
+</script>
+</body>
+</html>
