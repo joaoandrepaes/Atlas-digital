@@ -21,6 +21,7 @@ Frase da marca: Seja encontrado. No topo do Google e das IAs.
 - [Como saber se meu site aparece nas buscas do Google](https://assessoriaatlas.com.br/como-saber-se-meu-site-aparece-no-google): Veja como conferir se seu site aparece no Google, usar o Search Console e descobrir por que uma página não aparece nas buscas.
 - [Como funciona o Google Ads para atrair novos clientes](https://assessoriaatlas.com.br/como-funciona-o-google-ads-para-atrair-novos-clientes): Entenda o que é Google Ads, como funciona o leilão, o que pesa no custo e como ligar anúncio, página e SEO. Leia antes de investir.
 - [Ferramentas e plugins de SEO: como escolher os ideais](https://assessoriaatlas.com.br/ferramentas-e-plugins-de-seo-como-escolher-os-ideais): Aprenda a escolher ferramentas e plugins de SEO pelo objetivo, compatibilidade, custo e facilidade de uso, com critérios para cada tipo de site.
+- [Como captar clientes sem depender de anúncios pagos](https://assessoriaatlas.com.br/como-captar-clientes-sem-depender-de-anuncios-pagos): Aprenda a atrair clientes com buscas orgânicas, conteúdo útil, recomendações e bom atendimento. Veja canais, métricas e um plano prático de 90 dias.
 
 ## Artigos: GEO, AEO e inteligência artificial
 - [O que é GEO e como sua empresa aparece nas buscas com IA](https://assessoriaatlas.com.br/o-que-e-geo): Entenda o que é GEO, como as IAs escolhem quem citar e o que sua empresa pode fazer para aparecer nas respostas do ChatGPT e do Google.
